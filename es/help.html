@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayuda · Boomazo</title>
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<meta name="description" content="Ayuda para conectar TikTok, programar, encontrar borradores que no llegan, resolver bloqueos del cortafuegos o el antivirus, desconectar y borrar tus datos.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<a class="skip" href="#content">Saltar al contenido</a>
+<header>
+<a class="brand" href="index.html"><img src="../icono.png" alt="" width="40" height="40">Boomazo</a>
+<div class="lang" role="group" aria-label="Idioma"><a href="../help.html" lang="en" hreflang="en">English</a> <span aria-current="true">Español</span></div>
+<nav aria-label="Principal">
+<a href="index.html">Inicio</a>
+<a href="how-it-works.html">Cómo funciona</a>
+<a href="help.html" aria-current="page">Ayuda</a>
+<a href="download.html">Descarga</a>
+<a href="about.html">Quiénes somos y contacto</a>
+<a href="privacy.html">Política de privacidad</a>
+<a href="terms.html">Condiciones del servicio</a>
+</nav>
+</header>
+<main id="content" tabindex="-1">
+<h1>Ayuda</h1>
+<p class="lead">Busca aquí tu problema. Si no se resuelve, <a href="about.html#contact">escríbenos</a>.</p>
+<nav class="toc" aria-label="En esta página">
+<a href="#connect">Conectar</a>
+<a href="#schedule">Programar</a>
+<a href="#missing">Un borrador no ha llegado</a>
+<a href="#firewall">Cortafuegos o antivirus</a>
+<a href="#disconnect">Desconectar</a>
+<a href="#delete">Borrar tus datos</a>
+</nav>
+
+<h2 id="connect">Conectar tu cuenta de TikTok</h2>
+<ol class="steps">
+<li>Abre Conexiones en la app y pulsa el botón para conectar una sola vez.</li>
+<li>Tu navegador predeterminado abre la página de TikTok. Comprueba que la dirección es de tiktok.com antes de iniciar sesión.</li>
+<li>Mira qué cuenta tiene la sesión abierta. Si no es la que quieres, cámbiala ahí antes de aceptar.</li>
+<li>Acepta y vuelve a la app. Debería aparecer como «Conectado».</li>
+</ol>
+<h3>Si no se conecta</h3>
+<ul>
+<li>Cierra las pestañas de TikTok que hayan quedado de otros intentos y empieza de nuevo desde la app. Una pestaña antigua pertenece a un intento anterior y no sirve.</li>
+<li>Si no carga la página que sale después de iniciar sesión, comprueba que el navegador está en el mismo PC que la app. El inicio de sesión vuelve a una dirección que solo existe en tu ordenador (<code>localhost:53685</code>).</li>
+<li>Si la app dice que no tiene permiso para usar la red, ve a <a href="#firewall">Cortafuegos o antivirus</a>.</li>
+</ul>
+
+<h2 id="schedule">Programar un vídeo</h2>
+<ol class="steps">
+<li>Importa tu MP4 en Biblioteca.</li>
+<li>Elige la fecha y la hora en Calendario.</li>
+<li>Apruébalo. Un vídeo programado pero sin aprobar no se envía.</li>
+<li>Deja el PC encendido, sin suspender y con internet, y la app abierta.</li>
+</ol>
+<p>El envío puede empezar hasta un minuto después de la hora elegida. Si quieres cambiar la hora o cancelarlo, hazlo antes de que empiece. Cuando TikTok ya tiene el borrador, la app no puede retirarlo: descártalo en TikTok.</p>
+
+<h2 id="missing">Un borrador no ha llegado</h2>
+<p>Comprueba esto por orden:</p>
+<ol class="steps">
+<li><strong>El estado en el calendario.</strong> Si está por aprobar, no se ha enviado. Si está marcado como borrador, TikTok lo ha confirmado.</li>
+<li><strong>La hora.</strong> Cuenta con el minuto de margen y con lo que tarde la subida.</li>
+<li><strong>La bandeja de entrada de TikTok.</strong> Los borradores de la app llegan como una notificación de la bandeja, no a tu perfil.</li>
+<li><strong>La cuenta.</strong> En el móvil, asegúrate de estar en la misma cuenta de TikTok que conectaste. El nombre de la cuenta se ve en Conexiones.</li>
+<li><strong>Si la app estaba abierta.</strong> Si estaba cerrada, o el PC estaba apagado, suspendido o sin internet, el vídeo no salió a esa hora. Cuando vuelvas a abrirla, la app te pregunta si enviarlo, cambiar la fecha o cancelarlo.</li>
+<li><strong>La conexión.</strong> Si la app indica que la conexión ha caducado, vuelve a conectar en Conexiones.</li>
+</ol>
+<p>Antes de programar otra vez el mismo vídeo, mira la bandeja para no enviarlo dos veces.</p>
+
+<h2 id="firewall">Tu cortafuegos o antivirus bloquea la app</h2>
+<p>Lo habitual es que el envío o la conexión fallen al instante mientras el navegador funciona con normalidad. El mensaje puede incluir <code>os error 10013</code>: significa que Windows o un programa de seguridad ha rechazado la conexión.</p>
+<p class="note"><strong>Mantén activados el cortafuegos y el antivirus.</strong> Solo tienes que permitir una app.</p>
+<ol class="steps">
+<li>Asegúrate de haber descargado Boomazo desde esta web.</li>
+<li>Abre tu programa de seguridad y busca las reglas del cortafuegos o la lista de apps bloqueadas. Si no usas otro, míralo en Seguridad de Windows, en Firewall y protección de red.</li>
+<li>Busca Boomazo y permite sus conexiones <strong>salientes</strong>. No crees una regla para todos los programas ni para todas las conexiones entrantes.</li>
+<li>Cierra la app, ábrela de nuevo y vuelve a intentarlo.</li>
+<li>Si sigue bloqueada, mira si hay otra regla en tu programa de seguridad que tenga prioridad, o pregunta a su soporte.</li>
+</ol>
+<p>Si es un ordenador del trabajo o de clase, pregunta a quien lo gestione. Si tu programa de seguridad dice que el propio archivo es una amenaza, no fuerces su apertura: <a href="about.html#contact">mándanos el mensaje exacto</a>.</p>
+
+<h2 id="disconnect">Desconectar</h2>
+<ol class="steps">
+<li>En la app, abre Conexiones y pulsa Desconectar. Se borra el acceso guardado en tu PC y se pide a TikTok que retire el permiso. La app te dice si TikTok lo ha confirmado.</li>
+<li>En TikTok, abre Ajustes y privacidad › Seguridad › Permisos de aplicaciones y servicios, elige Boomazo y quítale el acceso. Los nombres del menú pueden cambiar según la versión de TikTok.</li>
+</ol>
+<p>Si TikTok no lo ha confirmado, o ya no tienes ese PC, haz el segundo paso para retirar el permiso. Cancela antes lo que tengas programado, porque sin conexión no se puede enviar.</p>
+
+<h2 id="delete">Borrar tus datos</h2>
+<p>Tus vídeos y tu calendario están en tu PC, no en una cuenta nuestra.</p>
+<dl>
+<div><dt>Vídeos y calendario de la app</dt><dd>En Ajustes, pulsa «Borrar todos mis datos…». Cancela lo programado y borra los vídeos, el calendario y el acceso a TikTok guardados en este PC.</dd></div>
+<div><dt>Tus archivos de vídeo originales</dt><dd>Son tuyos y siguen donde los guardaste. Si ya no los quieres, bórralos en Windows.</dd></div>
+<div><dt>El acceso a tu cuenta de TikTok</dt><dd>Sigue los dos pasos de <a href="#disconnect">Desconectar</a>.</dd></div>
+<div><dt>Borradores y publicaciones en TikTok</dt><dd>Bórralos en TikTok. La app no puede hacerlo por ti.</dd></div>
+<div><dt>La propia app</dt><dd>Desinstálala desde Configuración de Windows, en Aplicaciones. Antes, pulsa «Borrar todos mis datos…»: al desinstalar se quedan en este PC tus vídeos, el calendario, las preferencias y el acceso a TikTok guardado.</dd></div>
+<div><dt>Los correos que nos hayas enviado</dt><dd>Pídenos que los borremos en <a href="mailto:casihumanoslab@gmail.com">casihumanoslab@gmail.com</a>.</dd></div>
+</dl>
+<p>Para conocer tus derechos y cómo ejercerlos, lee la <a href="privacy.html">Política de privacidad</a>.</p>
+</main>
+<footer>
+<nav aria-label="Pie de página">
+<a href="privacy.html">Política de privacidad</a>
+<a href="terms.html">Condiciones del servicio</a>
+<a href="help.html">Ayuda</a>
+<a href="download.html">Descarga</a>
+<a href="about.html">Quiénes somos y contacto</a>
+</nav>
+<p>© 2026 Casi Humanos · <a href="mailto:casihumanoslab@gmail.com">casihumanoslab@gmail.com</a><br>Boomazo es un producto independiente. No está afiliado a TikTok ni cuenta con su respaldo.</p>
+</footer>
+</body>
+</html>
