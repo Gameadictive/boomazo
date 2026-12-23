@@ -6,9 +6,15 @@
 <title>Boomazo · Programa borradores de TikTok desde tu PC</title>
 <link rel="icon" href="../icono.svg" type="image/svg+xml">
 <meta name="description" content="Una app de Windows para creadores: importa tus vídeos, organízalos en un calendario y recíbelos en tu bandeja de TikTok como borradores.">
+<meta name="theme-color" content="#ffc98f">
 <link rel="stylesheet" href="../estilo.css">
+<script>
+// Prepara la portada para la escena 3D solo si el navegador puede dibujarla.
+try{if('noModule' in HTMLScriptElement.prototype&&document.createElement('canvas').getContext('webgl2'))document.documentElement.classList.add('con3d','inicio-raiz')}catch(e){}
+</script>
+<script type="module" src="../escena/escena.min.js" onerror="document.documentElement.classList.remove('con3d')"></script>
 </head>
-<body>
+<body class="inicio">
 <a class="skip" href="#content">Saltar al contenido</a>
 <header>
 <a class="brand" href="index.html"><img src="../icono.png" alt="" width="40" height="40">Boomazo</a>
@@ -24,12 +30,15 @@
 </nav>
 </header>
 <main id="content" tabindex="-1">
+<div class="historia">
+<section class="hero">
 <h1>Organiza tus vídeos de TikTok en el PC. Termínalos en TikTok.</h1>
 <p class="lead">Boomazo es una app de Windows para creadores. Importa los vídeos que has hecho, elige día y hora, y cada uno llegará a tu bandeja de entrada de TikTok como borrador. Tú le das los últimos retoques y decides cuándo publicarlo.</p>
 <p><a class="button" href="download.html">Descargar para Windows</a></p>
-
+</section>
+<div class="escena" id="escena"><img src="../boomazo-1024.png" alt="" width="1024" height="1024"></div>
+<section class="pasos">
 <p class="note"><strong>Conexión con TikTok en revisión.</strong> TikTok todavía no ha aprobado Boomazo para todas las cuentas. Hasta entonces puedes instalar la app y preparar vídeos, pero solo nuestras cuentas de prueba pueden conectarse a TikTok. Actualizaremos esta página cuando cambie.</p>
-
 <h2 id="how">Cómo funciona</h2>
 <ol class="steps">
 <li><h3>Conecta tu cuenta de TikTok</h3>Inicias sesión en la página de TikTok, en tu navegador. La app nunca ve tu contraseña.</li>
@@ -38,7 +47,19 @@
 <li><h3>Termina en TikTok</h3>El borrador llega a tu bandeja de entrada de TikTok. Ábrelo, pega el texto, elige quién puede verlo y publícalo.</li>
 </ol>
 <p><a href="how-it-works.html">Ver cada paso en detalle</a></p>
+</section>
+</div>
 
+<section class="banda tinta">
+<h2>La app, de cerca</h2>
+<div class="capturas">
+<figure><img src="../capturas/calendario-es.webp" alt="Pantalla Calendario con borradores programados" width="1600" height="1400" loading="lazy"><figcaption>Calendario, con borradores de ejemplo.</figcaption></figure>
+<figure><img src="../capturas/biblioteca-es.webp" alt="Pantalla Biblioteca con vídeos importados" width="1600" height="1011" loading="lazy"><figcaption>Biblioteca, con vídeos de ejemplo.</figcaption></figure>
+<figure><img src="../capturas/conexiones-es.webp" alt="Pantalla Conexiones con una cuenta de TikTok" width="1600" height="1011" loading="lazy"><figcaption>Conexiones, con un nombre de cuenta de ejemplo.</figcaption></figure>
+</div>
+</section>
+
+<section class="banda coral">
 <h2>Qué hace y qué no hace</h2>
 <dl>
 <div><dt>Solo envía borradores</dt><dd>La app no publica en tu perfil. Siempre publicas tú desde TikTok.</dd></div>
@@ -46,7 +67,9 @@
 <div><dt>Funciona con tu propia cuenta</dt><dd>Cualquier creador puede conectar una cuenta que sea suya o que tenga autorización para gestionar.</dd></div>
 <div><dt>Necesita la app abierta</dt><dd>A la hora programada, el PC tiene que estar encendido, con internet y con la app abierta. El envío puede empezar hasta un minuto después.</dd></div>
 </dl>
+</section>
 
+<section class="datos">
 <h2 id="requirements">Requisitos</h2>
 <p>Windows 10 (versión 1709 o posterior) o Windows 11, de 64 bits, conexión a internet y una cuenta de TikTok. La app está en español y en inglés.</p>
 <p>Precio: gratis.</p>
@@ -59,6 +82,7 @@
 <div><dt>¿Cómo me desconecto?</dt><dd>Desconecta la cuenta en la app y quítale el acceso en los ajustes de TikTok. <a href="help.html#disconnect">Ver cómo se hace</a>.</dd></div>
 <div><dt>¿Quién la hace?</dt><dd>Casi Humanos, un estudio pequeño que hace vídeos cortos de ciencia y crea sus propias herramientas. <a href="about.html">Quiénes somos y contacto</a></dd></div>
 </dl>
+</section>
 </main>
 <footer>
 <nav aria-label="Pie de página">

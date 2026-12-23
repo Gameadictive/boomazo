@@ -6,9 +6,15 @@
 <title>Boomazo · Schedule TikTok drafts from your PC</title>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <meta name="description" content="A Windows app for creators: import your own videos, plan them on a calendar and get them in your TikTok inbox as drafts.">
+<meta name="theme-color" content="#ffc98f">
 <link rel="stylesheet" href="estilo.css">
+<script>
+// Prepara la portada para la escena 3D solo si el navegador puede dibujarla.
+try{if('noModule' in HTMLScriptElement.prototype&&document.createElement('canvas').getContext('webgl2'))document.documentElement.classList.add('con3d','inicio-raiz')}catch(e){}
+</script>
+<script type="module" src="escena/escena.min.js" onerror="document.documentElement.classList.remove('con3d')"></script>
 </head>
-<body>
+<body class="inicio">
 <a class="skip" href="#content">Skip to content</a>
 <header>
 <a class="brand" href="index.html"><img src="icono.png" alt="" width="40" height="40">Boomazo</a>
@@ -24,12 +30,15 @@
 </nav>
 </header>
 <main id="content" tabindex="-1">
+<div class="historia">
+<section class="hero">
 <h1>Plan your TikTok videos on your PC. Finish them in TikTok.</h1>
 <p class="lead">Boomazo is a Windows app for creators. Import videos you made, choose a day and time, and each one arrives in your TikTok inbox as a draft. You add the final touches and decide when to post.</p>
 <p><a class="button" href="download.html">Download for Windows</a></p>
-
+</section>
+<div class="escena" id="escena"><img src="boomazo-1024.png" alt="" width="1024" height="1024"></div>
+<section class="pasos">
 <p class="note"><strong>TikTok connection under review.</strong> TikTok has not yet approved Boomazo for all accounts. Until it does, you can install the app and prepare videos, but only our test accounts can connect to TikTok. We will update this page when that changes.</p>
-
 <h2 id="how">How it works</h2>
 <ol class="steps">
 <li><h3>Connect your TikTok account</h3>You sign in on TikTok's own page in your browser. The app never sees your password.</li>
@@ -38,7 +47,19 @@
 <li><h3>Finish in TikTok</h3>The draft arrives in your TikTok inbox. Open it, paste your caption, choose who can see it, and post.</li>
 </ol>
 <p><a href="how-it-works.html">See each step in detail</a></p>
+</section>
+</div>
 
+<section class="banda tinta">
+<h2>The app, up close</h2>
+<div class="capturas">
+<figure><img src="capturas/calendario-en.webp" alt="Calendar screen with scheduled drafts" width="1600" height="1400" loading="lazy"><figcaption>Calendar, with sample drafts.</figcaption></figure>
+<figure><img src="capturas/biblioteca-en.webp" alt="Library screen with imported videos" width="1600" height="1011" loading="lazy"><figcaption>Library, with sample videos.</figcaption></figure>
+<figure><img src="capturas/conexiones-en.webp" alt="Connections screen with a TikTok account" width="1600" height="1011" loading="lazy"><figcaption>Connections, with a sample account name.</figcaption></figure>
+</div>
+</section>
+
+<section class="banda coral">
 <h2>What it does, and what it doesn't</h2>
 <dl>
 <div><dt>Sends drafts only</dt><dd>The app does not post to your profile. You always publish from TikTok.</dd></div>
@@ -46,7 +67,9 @@
 <div><dt>Works with your own account</dt><dd>Any creator can connect an account they own or are authorised to manage.</dd></div>
 <div><dt>Needs the app open</dt><dd>At the scheduled time your PC must be on, online and running the app. Uploads can start up to a minute later.</dd></div>
 </dl>
+</section>
 
+<section class="datos">
 <h2 id="requirements">Requirements</h2>
 <p>Windows 10 (version 1709 or later) or Windows 11, 64-bit, an internet connection and a TikTok account. The app works in English and Spanish.</p>
 <p>Price: free.</p>
@@ -59,6 +82,7 @@
 <div><dt>How do I disconnect?</dt><dd>Disconnect in the app and remove its access in your TikTok settings. <a href="help.html#disconnect">See how</a>.</dd></div>
 <div><dt>Who makes it?</dt><dd>Casi Humanos, a small studio that makes science shorts and builds its own tools. <a href="about.html">About and contact</a></dd></div>
 </dl>
+</section>
 </main>
 <footer>
 <nav aria-label="Footer">

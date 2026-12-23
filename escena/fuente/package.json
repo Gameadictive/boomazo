@@ -1,0 +1,10 @@
+{
+  "name": "boomazo-escena",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "formas": "python3 formas.py > formas.js",
+    "build": "esbuild escena.js --bundle --minify --format=esm --target=es2020 --legal-comments=inline --outfile=../escena.min.js"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "0.188.0" }
+}
